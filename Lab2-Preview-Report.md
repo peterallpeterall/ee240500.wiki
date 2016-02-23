@@ -1,7 +1,7 @@
 # Lab2 Preview Report
 ### Topics
 * Introduce kermit and U-boot
-* Introduce root
+* Introduce root and TFTP server
 
 ### Introduce kermit and U-boot
 * **Introduction**
@@ -16,3 +16,19 @@ U-boot則是用於ARM版上的標準boot loader，boot loader指的是加載了�
   我們將安中U-boot到Nitrogen6X板子上的Flash memory，在安裝的過程中，我們會利用imx_usb_loader來跑U-boot，並利用這個U-boot來讀或寫從Micro SD card到Flash的U-boot binary。
 
 * **Questions about the topic or our lab**
+
+  講義中提到我們選用一個"特別的工具"imx_usb_loader來跑U-boot，為什麼他比較特別?是否可以用其他的工具來完成同樣的目的?
+
+### Introduce root and TFTP server
+* **Introduction**
+
+  在Unix-like的系統中，系統管理者與使用者的距離相較於傳統Windows系統來得更遠，而當使用者需要做system-wide configurations, starting/stopping services,以及 manipulations on system-wide files or devices這些動作時，就需要系統管理者的權限，而此權限就稱之為root。
+而TFTP則是一個替U-boot下載大型檔案(kernel and rootfs)到記憶體的一個簡單的ftp protocol。
+
+* **Related parts of our lab**
+
+  在實驗中，我們會在Ubuntu使用tftp server，讓我們能在tftp server上使用kernel and Ramdisk rootfs files，要存取這些boot files，我們先boot Nitrogen6X至U-boot並建立U-boot環境。在此環境內，我們利用tftpboot從host下載檔案到Nitrogen6X的DRAM，我們就可以利用U-boot內的kernel和rootfs來進行boot的動作。
+
+* **Questions about the topic or our lab**
+
+  為何在Unix-like的系統中，系統管理者與使用者的距離相較於傳統Windows系統來得更遠?
