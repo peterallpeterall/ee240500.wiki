@@ -15,8 +15,10 @@ Tool chain是一組利用特定stages(例如GCC、binutils和glibc)連接的獨�
 
 ### CMake
 * **Introduction**  
- contents 
+ CMake為利用compiler independent方法來管理軟體建構過程的免費、開放的cross-platform，他被設計用來支持目錄層次結構和應用。CMake可以在我們選擇的編譯環境中使用原生的makefile和工作區。他可以處理in-place和out-of-place的建立，使source tree的建立以及cross-compilation能夠進行，其中一個關鍵的功能是在source tree外建立一個目錄樹，能確保建立的目錄移除後，source files不會受到影響。CMake可以locate可執行的文件和資料，這些location會存在cache中，而cache可利用圖形編輯器來編輯。
+
 * **Related parts of our lab**  
- contents  
+ 在本實驗中，我們利用Cmake來為OpenCV建立自動的cross-compile。我們會在extracted rootfs directory安裝ext3 image file和OpenCV，並在最後建立並安裝另外的ext3 image file(內含新的OpenCV)在Nitrogen6X版上做測試。
+
 * **Questions about the topic or our lab**
  contents    
