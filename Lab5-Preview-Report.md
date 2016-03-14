@@ -15,8 +15,9 @@
 
 ### Web framework like ruby on rails, django, etc.
 * **Introduction**  
- contents 
+ Web應用框架（Web application framework）或稱web framework，是一種電腦軟體框架，用來支援web application interface(API)、web resources及web serverices的開發。這種框架有助於減輕網頁開發時共通性活動的工作負荷，例如許多框架提供libraries for datapath access、templating frameworks以及session management等，可提昇程式碼的可再用性。
 * **Related parts of our lab**  
- contents  
+ 在本實驗中，我們須利用加速規來擷取數據之外，還需展示我們所擷取到的數據，而我們會將擷取到的數據顯示在動態網站上，因為我們要Programming APIs of serial protocols，所以需要web application framwork來進行支援。 
 * **Questions about the topic or our lab**
- contents    
+ 
+  對於webapplication framwork的使用方式及應用還是有些不懂  
